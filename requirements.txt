@@ -1,0 +1,13 @@
+crewai
+tavily-python
+python-dotenv
+pydantic
+
+fastapi
+uvicorn
+streamlit
+requests
+
+pytest
+
+
