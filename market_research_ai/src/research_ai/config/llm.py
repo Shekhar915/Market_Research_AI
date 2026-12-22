@@ -1,6 +1,6 @@
 from crewai import LLM
 
-from market_research_ai.config import settings
+from market_research_ai.src.research_ai.config import settings
 
 def get_llm():
     llm = LLM(
