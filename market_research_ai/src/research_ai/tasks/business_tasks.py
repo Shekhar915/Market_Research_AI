@@ -1,4 +1,4 @@
-import crewai import Task
+from crewai import Task
 
 from market_research_ai.src.research_ai.crews.strategy_crew import research_crew 
 from market_research_ai.src.research_ai.crews.audit_crew import audit_crew
