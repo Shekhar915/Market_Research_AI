@@ -15,13 +15,13 @@ research_crew = Agent(
     tools=[web_search_tool],
     goal = (
         "Conduct comprehensive business research on the given topic. "
-        "Identify key trends, risks, and opportunities in the business landscape."
-        "Provide a detailed report kpis with actionable insights."
+        "Identify key trends, risks, and opportunities in the business landscape. "
+        "Provide a detailed report kpis with actionable insights. "
     ),
     backstory = (
         'You are a business research analyst with expertise '
-        'in conducting thorough research and providing actionable insights. ',
-        'you challenge weak assumtions and produce final recommendations for the business report. ',
+        'in conducting thorough research and providing actionable insights. '
+        'you challenge weak assumptions and produce final recommendations for the business report. '
     ),
     max_iterations=5
 )
