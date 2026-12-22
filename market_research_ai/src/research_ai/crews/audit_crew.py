@@ -14,14 +14,14 @@ audit_crew = Agent(
     llm=llm,
     tools=[web_search_tool],
     goal = (
-        "Review the complete business report ",
-        "list down all the assumptions made in the report and provide a summary of the findings."
+        "Review the complete business report "
+        "list down all the assumptions made in the report and provide a summary of the findings. "
         "List down the unexpected or unrealistic claims"
     ),
     backstory = (
         'You are a business research analyst with expertise '
-        'in auditing business reports. ',
-        'you challenge weak assumtions and produce final recommendations for the business report. ',
+        'in auditing business reports. '
+        'you challenge weak assumptions and produce final recommendations for the business report. '
     ),
     max_iterations=3
 )
