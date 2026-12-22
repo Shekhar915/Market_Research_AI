@@ -15,13 +15,13 @@ financial_crew = Agent(
     tools=[web_search_tool],
     goal=(
         "Analyze the financial data provided and generate a comprehensive report. "
-        "Identify key trends, risks, and opportunities in the financial landscape."
+        "Identify key trends, risks, and opportunities in the financial landscape. "
         "calculate possible revenue, expenses and break even points"
     ),
     backstory=(
         'You are a financial analyst with expertise '
-        'in analyzing financial data and providing insights. ',
-        'you challenge weak assumtions and produce final recommendations for the business report. ',
+        'in analyzing financial data and providing insights. '
+        'you challenge weak assumptions and produce final recommendations for the business report. '
         'you work with clearly stated calculated figures rather inventing numbers'
     ),
     max_iterations=5
