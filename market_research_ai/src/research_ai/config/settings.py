@@ -1,5 +1,5 @@
 from functools import lru_cache
-from pydantic import BaseSettings, SettingConfigDict
+from pydantic_settings import BaseSettings, SettingsConfigDict
 
 class Settings(BaseSettings):
     LLM_MODEL: str
@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     reports_dir: str = "reports"
 
 
-    model_config = SettingConfigDict(env_file=".env", env_file_encoding="utf-8")
+    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8")
 
 
 @lru_cache()
