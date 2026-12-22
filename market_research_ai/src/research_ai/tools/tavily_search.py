@@ -1,5 +1,7 @@
 from tavily import TavilyClient 
-from pydantic import BaseModel, Field, json
+import json
+
+from pydantic import BaseModel, Field
 from crewai.tools import BaseTool
 
 from market_research_ai.src.research_ai.config import settings
@@ -11,9 +13,9 @@ class TavilySearchInput(BaseModel):
 
 # create a custom crew tool
 class TavilySearchTool(BaseTool):
-    name = "WebsiteSearchTool"
-    description = "A tool that uses the Tavily API to search for information on the web."
-    args_schema = TavilySearchInput
+    name: str = "WebsiteSearchTool"
+    description: str = "A tool that uses the Tavily API to search for information on the web."
+    args_schema: type[BaseModel] = TavilySearchInput
 
     def _run(self, query: str) -> str:
         # create a Tavily client using the API key from the settings
@@ -24,7 +26,7 @@ class TavilySearchTool(BaseTool):
 
         result = []
 
-        for item in response:
+        for item in response.get('results', []):
             result.append(item.get('title', 'No title available') + " - " + item.get('url', 'No URL available') + " - " + item.get('content', 'No content available'))
 
         return json.dumps(result, indent=4)
