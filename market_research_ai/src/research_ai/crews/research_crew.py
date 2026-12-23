@@ -23,5 +23,5 @@ research_crew = Agent(
         'in conducting thorough research and providing actionable insights. '
         'you challenge weak assumptions and produce final recommendations for the business report. '
     ),
-    max_iterations=5
+    max_iter=5
 )

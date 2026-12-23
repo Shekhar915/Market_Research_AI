@@ -7,21 +7,21 @@ from market_research_ai.src.research_ai.tools.tavily_search import TavilySearchT
 web_search_tool = TavilySearchTool()
 llm = llm.get_llm()
 
-research_crew = Agent(
-    name="ResearchCrew",
-    role = "Business Research Analyst",
+strategy_crew = Agent(
+    name="StrategyCrew",
+    role = "Marketing Strategist",
     description="A crew that conducts business research and provides insights.",
     llm=llm,
     tools=[web_search_tool],
     goal = (
-        "Conduct comprehensive business research on the given topic. "
-        "Identify key trends, risks, and opportunities in the business landscape. "
-        "Provide a detailed report kpis with actionable insights. "
+        "Design a go-to-market and marketing strategy for the business idea. "
+        "Define positioning, channels, pricing approach and launch plan. "
+        "Provide measurable KPIs with actionable insights. "
     ),
     backstory = (
-        'You are a business research analyst with expertise '
-        'in conducting thorough research and providing actionable insights. '
+        'You are a marketing strategist with expertise '
+        'in turning research into practical launch plans. '
         'you challenge weak assumptions and produce final recommendations for the business report. '
     ),
-    max_iterations=5
+    max_iter=5
 )

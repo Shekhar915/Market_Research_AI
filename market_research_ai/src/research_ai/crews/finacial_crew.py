@@ -24,5 +24,5 @@ financial_crew = Agent(
         'you challenge weak assumptions and produce final recommendations for the business report. '
         'you work with clearly stated calculated figures rather inventing numbers'
     ),
-    max_iterations=5
+    max_iter=5
 )

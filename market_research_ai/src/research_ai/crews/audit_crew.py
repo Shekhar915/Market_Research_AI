@@ -23,7 +23,7 @@ audit_crew = Agent(
         'in auditing business reports. '
         'you challenge weak assumptions and produce final recommendations for the business report. '
     ),
-    max_iterations=3
+    max_iter=3
 )
 
 
