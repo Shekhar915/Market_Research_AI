@@ -21,3 +21,15 @@ strategist, product strategist and quality auditor.
 pip install -r requirements.txt
 copy .env.example market_research_ai\.env   # then add your own keys
 ```
+
+## Run
+
+From the repository root:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m streamlit run market_research_ai\app\streamlit_app.py
+```
+
+Optional API: `.venv\Scripts\python -m uvicorn market_research_ai.app.api.main:app`
