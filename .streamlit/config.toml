@@ -1,0 +1,6 @@
+[server]
+# local only: anyone who can open the app spends your API quota
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
