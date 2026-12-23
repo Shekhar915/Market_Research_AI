@@ -1,4 +1,4 @@
-crewai
+crewai[google-genai]
 tavily-python
 python-dotenv
 pydantic
