@@ -4,7 +4,7 @@ import json
 from pydantic import BaseModel, Field
 from crewai.tools import BaseTool
 
-from market_research_ai.src.research_ai.config import settings
+from market_research_ai.src.research_ai.config.settings import settings
 
 # we are defining a tool that uses the Tavily API to search for information on the web. The tool takes a query as input and returns the search results.
 class TavilySearchInput(BaseModel):
